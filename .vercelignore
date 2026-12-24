@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+node_modules
+server.js
+2026_year_end_wishing_tree_realistic (1).html
+README.md

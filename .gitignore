@@ -1,0 +1,7 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.vercel
+.DS_Store
+2026_year_end_wishing_tree_realistic (1).html
